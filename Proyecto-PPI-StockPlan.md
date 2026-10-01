@@ -1,4 +1,4 @@
-Descripción:
+![alt](url)Descripción:
 
 StockPlan es una aplicación web orientada a la gestión integrada de inventarios y pedidos, diseñada para facilitar el control de las existencias, la recepción de mercancía y el seguimiento de los pedidos hasta su entrega en tienda. El proyecto surge como respuesta a las dificultades que pueden presentarse en el control de entradas y salidas de productos, el registro de mercancía rechazada por condiciones de calidad y el seguimiento de las solicitudes realizadas por los clientes. La falta de un registro centralizado puede generar diferencias entre las cantidades disponibles y las existencias reales, retrasos en la atención de los pedidos y poca información para anticipar el agotamiento de determinados productos.
 
@@ -31,4 +31,6 @@ Objetivos específicos:
 
 6. Implementar y evaluar la solución inicialmente en un entorno local y posteriormente mediante Docker y servicios de AWS, con el propósito de validar su funcionamiento y las condiciones básicas de despliegue, monitoreo y disponibilidad.
 
+
+<img width="583" height="675" alt="image" src="https://github.com/user-attachments/assets/c56ebdf3-7883-4dc4-acaf-ae9da2a88958" />
 
