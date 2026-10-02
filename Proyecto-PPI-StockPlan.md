@@ -1,4 +1,4 @@
-![alt](url)Descripción:
+Descripción:
 
 StockPlan es una aplicación web orientada a la gestión integrada de inventarios y pedidos, diseñada para facilitar el control de las existencias, la recepción de mercancía y el seguimiento de los pedidos hasta su entrega en tienda. El proyecto surge como respuesta a las dificultades que pueden presentarse en el control de entradas y salidas de productos, el registro de mercancía rechazada por condiciones de calidad y el seguimiento de las solicitudes realizadas por los clientes. La falta de un registro centralizado puede generar diferencias entre las cantidades disponibles y las existencias reales, retrasos en la atención de los pedidos y poca información para anticipar el agotamiento de determinados productos.
 
@@ -9,6 +9,9 @@ Problema:
 En la gestión de inventarios y pedidos se presentan dificultades relacionadas con el control de existencias, el registro de entradas y salidas, la identificación de productos rechazados por condiciones de calidad y el seguimiento de los pedidos. La ausencia de un registro centralizado puede generar inconsistencias entre las cantidades disponibles y las cantidades reales, así como retrasos en la atención de los pedidos y falta de
 información para anticipar el agotamiento de determinados productos.
 
+<img width="864" height="434" alt="image" src="https://github.com/user-attachments/assets/2a63e13b-345d-44e3-a85a-9c64d34dd046" />
+
+
 Alcance:
 
 StockPlan contempla el desarrollo de una aplicación web para la gestión de productos, inventario y pedidos en un entorno controlado. La solución contará con roles, donde cada uno tendrá funciones de acuerdo con sus responsabilidades dentro del sistema. Se incluirán procesos para el registro de productos, recepción de mercancía, control de existencias, movimientos de inventario, gestión y seguimiento de pedidos, registro de productos rechazados, generación de alertas y recomendaciones de reposiciones basadas en el consumo histórico.
@@ -16,6 +19,9 @@ StockPlan contempla el desarrollo de una aplicación web para la gestión de pro
 Objetivo: 
 
 Desarrollar una aplicación web para la gestión integrada de inventarios y pedidos que permita controlar las entradas, salidas, ventas y rechazos de productos, realizar el seguimiento de los pedidos hasta su entrega en tienda y generar recomendaciones de reposición a partir del historial de consumo, con el fin de mejorar la trazabilidad del inventario.
+
+<img width="867" height="296" alt="image" src="https://github.com/user-attachments/assets/4378fa47-edc2-48a1-aaab-328d377193aa" />
+
 
 Objetivos específicos:
 
@@ -33,4 +39,8 @@ Objetivos específicos:
 
 
 <img width="583" height="675" alt="image" src="https://github.com/user-attachments/assets/c56ebdf3-7883-4dc4-acaf-ae9da2a88958" />
+
+
+<img width="864" height="572" alt="image" src="https://github.com/user-attachments/assets/4f00f443-c5f6-4619-85a2-ced6f02d544e" />
+
 
