@@ -38,8 +38,6 @@ Objetivos específicos:
 6. Implementar y evaluar la solución inicialmente en un entorno local y posteriormente mediante Docker y servicios de AWS, con el propósito de validar su funcionamiento y las condiciones básicas de despliegue, monitoreo y disponibilidad.
 
 
-<img width="583" height="675" alt="image" src="https://github.com/user-attachments/assets/c56ebdf3-7883-4dc4-acaf-ae9da2a88958" />
-
 
 <img width="864" height="572" alt="image" src="https://github.com/user-attachments/assets/4f00f443-c5f6-4619-85a2-ced6f02d544e" />
 
