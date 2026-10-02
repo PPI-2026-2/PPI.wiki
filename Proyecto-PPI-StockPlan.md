@@ -41,4 +41,9 @@ Objetivos específicos:
 
 <img width="864" height="572" alt="image" src="https://github.com/user-attachments/assets/4f00f443-c5f6-4619-85a2-ced6f02d544e" />
 
+Herramientas que se va a utilizar:
+
+Conjunto de manera local: React.js + Node.js/Express + Oracle 19c + Docker + Git/GitHub + Postman.
+
+Conjunto en AWS: EC2 + RDS Oracle + Auto Scaling + Route 53
 
